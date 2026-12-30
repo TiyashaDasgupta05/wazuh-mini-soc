@@ -1,2 +1,23 @@
-# wazuh-mini-soc
-Mini-SOC built with Wazuh SIEM: custom detection rules, MITRE ATT&amp;CK mapping, and SOC L1 alert triage
+# Wazuh Mini-SOC
+
+A mini Security Operations Center built with Wazuh SIEM to practice SOC L1 detection engineering and alert triage.
+
+## Architecture
+Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashboard
+
+## Detections
+| # | Detection | Custom Rule | MITRE ATT&CK | Status |
+|---|---|---|---|---|
+| 1 | Brute-force login | 100100 | T1110 Brute Force | Done |
+| 2 | Malware / suspicious file | - | T1204 User Execution | Planned |
+| 3 | Privilege escalation / new admin user | - | T1136 Create Account | Planned |
+| 4 | File integrity change | - | T1565 Data Manipulation | Planned |
+
+## Skills Practiced
+- SIEM deployment and agent enrollment
+- Custom correlation rule writing in local_rules.xml
+- Alert triage and investigation
+- MITRE ATT&CK mapping
+
+## Detection 1: Brute-Force
+See `detections/01-brute-force.md`
