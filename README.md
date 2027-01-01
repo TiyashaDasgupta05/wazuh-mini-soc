@@ -10,7 +10,7 @@ Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashbo
 |---|---|---|---|---|
 | 1 | Brute-force login | 100100 | T1110 Brute Force | Done |
 | 2 | Malware / suspicious file | 100002 | T1204 User Execution | Done |
-| 3 | Privilege escalation / new admin user | - | T1136 Create Account | Planned |
+| 3 | Privilege escalation / new admin user | 100003 | T1136 Create Account | Done |
 | 4 | File integrity change | - | T1565 Data Manipulation | Planned |
 
 ## Skills Practiced
@@ -24,3 +24,6 @@ See `detections/01-brute-force.md`
 
 ## Detection 2: Malware/Suspicious File
 See `detections/02-malware.md`
+
+## Detection 3: Privilege Escalation / New Admin User
+See `detections/03-privilege-escalation.md`
