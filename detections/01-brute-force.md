@@ -34,7 +34,7 @@ This reduces noise. One typo is not an alert, 5 in 2 minutes is.
 - Custom alert: Rule 100100, Level 12
 - Description: Custom Detection 1: Brute Force Attack Detected - 5 failed Windows logins in 2 minutes
 
-![Detection 1 Alert](../screenshots/02-brute-force.png)
+![Detection 1 Alert](../screenshots/02-brute-force-alert.png)
 
 ## Key Learning
 One failed login is just a typo, not an attack. Correlation rules reduce noise by only alerting when the same behaviour repeats in a short time window, 5 failures in 120 seconds.
