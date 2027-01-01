@@ -17,14 +17,13 @@ This reduces noise. One typo is not an alert, 5 in 2 minutes is.
 
 ## Custom Rule: local_rules.xml
 ```xml
-<group name="windows,authentication_failed,">
-  <rule id="100100" level="10" frequency="5" timeframe="120">
+<group name="windows,custom_detection_1,">
+  <rule id="100100" level="12" frequency="5" timeframe="120">
     <if_matched_sid>60122</if_matched_sid>
-    <same_source_ip />
-    <description>Brute-force attack: 5 failed logons in 120 seconds</description>
+    <description>Custom Detection 1: Brute Force Attack Detected - 5 failed Windows logins in 2 minutes</description>
     <mitre>
       <id>T1110</id>
     </mitre>
-    <group>authentication_failures,pci_dss_10.2.4,pci_dss_10.2.5,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_AU.6,nist_800_53_AC.7,</group>
+    <group>authentication_failures,custom_detection,</group>
   </rule>
 </group>
