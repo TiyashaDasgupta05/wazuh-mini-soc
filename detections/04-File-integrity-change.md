@@ -83,7 +83,7 @@ Custom rule 100004 fired again, proving the 553 (deleted) parent branch also wor
 - Added new file: Rule 554 only, Level 5, custom alert suppressed
 - Deleted sensitive file: Rule 100004, Level 12
 
-![Detection 4 Alert](../screenshots/04-File-integrity-change.png)
+![Detection 4 Alert](../screenshots/05-File-integrity-change.png)
 
 ## Key Learning
 FIM is only useful if you tell it what to watch. Default FIM would never have seen my sensitive folder, and without realtime it would have taken up to 12 hours.
