@@ -12,6 +12,9 @@ Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashbo
 | 2 | Malware / suspicious file | 100002 | T1204 User Execution | Done |
 | 3 | Privilege escalation / new admin user | 100003 | T1136 Create Account | Done |
 | 4 | File integrity change | 100004 | T1565 Data Manipulation | Done |
+| 5 | Suspicious PowerShell encoded command | 100005 | T1059.001 PowerShell | Planned |
+| 6 | Persistence via Startup folder | 100006 | T1547.001 Registry Run Keys / Startup Folder | Planned |
+| 7 | New Windows service installed | 100007 | T1543.003 Windows Service | Planned |
 
 ## Skills Practiced
 - SIEM deployment and agent enrollment
