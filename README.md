@@ -21,4 +21,6 @@ Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashbo
 
 ## Detection 1: Brute-Force
 See `detections/01-brute-force.md`
+
+## Detection 2: Malware/Suspicious File
 See `detections/02-malware.md`
