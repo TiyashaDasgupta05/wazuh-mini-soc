@@ -42,3 +42,19 @@ See `detections/06-Persistance-via-startup.md`
 
 ## Detection 7: New Windows Service Installed
 See `detections/07-windows-service.md`
+
+## Testing & Validation
+
+Every detection was validated with an attack simulation. Detections 2-7 were also validated with a legitimate/negative test to confirm tuning suppresses false positives.
+
+| # | Attack simulation | Custom alert | Negative test | Result |
+| --- | --- | --- | --- | --- |
+| 1 | 5 failed Windows logins in 120 seconds | 100001, Level 12 | Single failed login stays at built-in Level 5 | Detected |
+| 2 | EICAR test file in Downloads, forced Defender scan | 100002, Level 14 | Filter temporarily set to Low, Severe EICAR did not fire custom rule | Detected, severity filter verified |
+| 3 | Unauthorized user `hacker_test` added `hacker2` to Administrators | 100003, Level 14 | Authorized admin `hp` added user, custom rule suppressed | Detected, whitelist verified |
+| 4 | Modified, then deleted, file in `C:\Sensitive` | 100004, Level 12 | Added new file, only built-in 554 Level 5 | Detected, event-type tuning verified |
+| 5 | `powershell.exe -EncodedCommand` with Base64 payload | 100005, Level 10 | Normal `Write-Host`, no alert | Detected, keyword tuning verified |
+| 6 | Added `.bat` file to per-user Startup folder | 100006, Level 12 | Added `.txt` to Startup, only built-in 554 Level 5 | Detected, extension tuning verified |
+| 7 | Installed service running `cmd.exe` as LocalSystem | 100007, Level 12 | Installed service from `C:\Program Files`, only built-in 61138 Level 5 | Detected, path tuning verified |
+
+**Result: 7/7 attack simulations detected. 6/6 negative tests correctly suppressed at custom-rule level.**
