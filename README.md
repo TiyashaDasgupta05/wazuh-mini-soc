@@ -13,7 +13,7 @@ Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashbo
 | 3 | Privilege escalation / new admin user | 100003 | T1136 Create Account | Done |
 | 4 | File integrity change | 100004 | T1565 Data Manipulation | Done |
 | 5 | Suspicious PowerShell encoded command | 100005 | T1059.001 PowerShell | Done |
-| 6 | Persistence via Startup folder | 100006 | T1547.001 Registry Run Keys / Startup Folder | Planned |
+| 6 | Persistence via Startup folder | 100006 | T1547.001 Registry Run Keys / Startup Folder | Done |
 | 7 | New Windows service installed | 100007 | T1543.003 Windows Service | Planned |
 
 ## Skills Practiced
@@ -36,3 +36,6 @@ See `detections/04-File-integrity-change.md`
 
 ## Detection 5: Suspicious PowerShell encoded command
 See `detections/05-powershell-encoded.md`
+
+## Detection 6: Persistence via Startup Folder
+See `detections/06-Persistance-via-startup.md`
