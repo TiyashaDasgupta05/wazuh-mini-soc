@@ -8,7 +8,7 @@ Windows 11 endpoint (Wazuh Agent) -> Wazuh Manager in VirtualBox -> Wazuh Dashbo
 ## Detections
 | # | Detection | Custom Rule | MITRE ATT&CK | Status |
 |---|---|---|---|---|
-| 1 | Brute-force login | 100100 | T1110 Brute Force | Done |
+| 1 | Brute-force login | 100001 | T1110 Brute Force | Done |
 | 2 | Malware / suspicious file | 100002 | T1204 User Execution | Done |
 | 3 | Privilege escalation / new admin user | 100003 | T1136 Create Account | Done |
 | 4 | File integrity change | 100004 | T1565 Data Manipulation | Done |
